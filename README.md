@@ -1,5 +1,9 @@
 # Altarpieces
-Sources for AltStore, SideStore, Feather and LiveContainer.
+Sources for AltStore, SideStore, Feather, LiveContainer and other signers.
+
+**All apps in one source:** `https://raw.githubusercontent.com/AltSourcerer/Altarpieces/main/altarpieces.json`
+
+Or add apps individually:
 
 | App | Source URL |
 |---|---|

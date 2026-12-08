@@ -274,6 +274,32 @@ APPS = {
     "serenity": check_serenity,
 }
 
+# One source with every app, for clients that take a single URL. Built from
+# the per-app files, never edited by hand, so the two can never disagree.
+COMBINED = "altarpieces.json"
+COMBINED_FROM = ["neofreebird.json", "serenity.json", "youmod.json"]
+
+
+def build_combined():
+    path = ROOT / COMBINED
+    combined = {
+        "name": "Altarpieces",
+        "identifier": "com.altarpieces",
+        "apiVersion": "v2",
+        "subtitle": "NeoFreeBird, Serenity and YouMod in one source",
+        "description": "Every app from Altarpieces in one AltStore/Feather/SideStore/LiveContainer source. Kept current automatically.",
+        "website": "https://github.com/AltSourcerer/Altarpieces",
+        "sourceURL": f"https://raw.githubusercontent.com/AltSourcerer/Altarpieces/main/{COMBINED}",
+        "apps": [app for name in COMBINED_FROM for app in load(name)[1]["apps"]],
+        "news": [],
+    }
+    ids = [a["bundleIdentifier"] for a in combined["apps"]]
+    if len(ids) != len(set(ids)):
+        raise SyncError(f"duplicate bundle ids in {COMBINED}: {ids}")
+    before = path.read_text() if path.exists() else None
+    save(path, combined)
+    return before != path.read_text()
+
 
 def main(argv):
     names = argv or list(APPS)
@@ -295,6 +321,9 @@ def main(argv):
             print(f"  {msg}")
         else:
             print("  no change")
+
+    if build_combined() and not updates:
+        updates.append(f"Rebuild {COMBINED}")
 
     if (msg_file := os.environ.get("COMMIT_MSG_FILE")) and updates:
         pathlib.Path(msg_file).write_text("\n".join(updates) + "\n")

@@ -3,9 +3,15 @@ name: Sync sources
 # Every app is checked on each run (see scripts/sync.py):
 #   - youmod, neofreebird: re-point at upstream's latest IPA after verifying it.
 #     YouMod's upstream deletes old assets, so a pinned URL dies ~weekly.
+#   - altarpieces.json: all apps in one source, rebuilt from the files above.
 #   - serenity: built here; keep one open issue while TikTok on the App Store
 #     is newer than the build, and close it once serenity.json catches up.
 on:
+  # Hand edits to a per-app source (e.g. a new Serenity release) rebuild
+  # altarpieces.json right away. The bot's own pushes don't retrigger this.
+  push:
+    branches: [main]
+    paths: ['neofreebird.json', 'serenity.json', 'youmod.json', 'scripts/**']
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:

@@ -1,0 +1,399 @@
+{
+  "name": "Altarpieces",
+  "identifier": "com.altarpieces",
+  "apiVersion": "v2",
+  "subtitle": "NeoFreeBird, Serenity and YouMod in one source",
+  "description": "Every app from Altarpieces in one AltStore/Feather/SideStore/LiveContainer source. Kept current automatically.",
+  "website": "https://github.com/AltSourcerer/Altarpieces",
+  "sourceURL": "https://raw.githubusercontent.com/AltSourcerer/Altarpieces/main/altarpieces.json",
+  "apps": [
+    {
+      "name": "NeoFreeBird",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "NeoFreeBird",
+      "subtitle": "NeoFreeBird 7.4.0",
+      "category": "social",
+      "version": "12.46.1",
+      "versionDate": "2026-11-30T17:48:50Z",
+      "versionDescription": "NeoFreeBird 7.4.0 (Twitter 12.46.1)\n\nNew Features\n- Added option to disable double-tap to like\n- Removed the “Calls” button\n- Added an option to stop rendering all media (helps with limited data)\n- Updated “Block Link Tracking” to skip t.co altogether\n- Added options to hide Tweets labeled as AI or Promoted\n- Added options to hide the “Videos” and “Articles” tabs in the History section\n- Added the option to enable a vertical tab bar for the iPhone\n- Enabled the experimental “Undo refresh” option for all users\n- Added a vertical tab bar option for iPhone Duo\n\nFixes\n- Fixed the message bar not showing up on iPad\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\n- Fixed some issues with forced LTR mode\n- Updated how blocking the typing indicator works\n- Fixed XChat attachments not loading\n- Fixed a few stale keys with the web reply option\n- Fixed some small bugs in timeline filtering\n- Fixed the tweak not bypassing all sensitive media warnings\n- Fixed the app hiding the old Twitter logo\n- Fixed the Dim theme not rendering some elements as white\n- Fixed a crash with custom fonts\n- Fixed longer tweets (only for X Premium users) not being able to be sent\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\n- Fixed major network stalls (should speed up the app considerably now)\n- Fixed the dim theme so that it no longer needs a restart to take effect\n- Fixed the app being extremely slow when run in LiveContainer\n- Fixed the web login option not working for users with the new web client and past 12.46",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
+      "size": 322963218,
+      "localizedDescription": "Twitter, as it was before the rebrand: the bird icon and Twitter naming are back. Built on BHTwitter — download videos, hide ads and promoted tweets, block link tracking, custom fonts and tints, the classic tab bar, and much more. Open the NeoFreeBird settings by holding the Twitter icon at the top of the home feed.",
+      "iconURL": "https://raw.githubusercontent.com/AltSourcerer/Altarpieces/main/assets/NeoFreeBird.png",
+      "tintColor": "1DA1F2",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/NeoFreeBird/app/HEAD/resources/timeline/timeline1.png",
+        "https://raw.githubusercontent.com/NeoFreeBird/app/HEAD/resources/timeline/timeline2.png",
+        "https://raw.githubusercontent.com/NeoFreeBird/app/HEAD/resources/timeline/timeline3.png",
+        "https://raw.githubusercontent.com/NeoFreeBird/app/HEAD/resources/timeline/timeline4.png",
+        "https://raw.githubusercontent.com/NeoFreeBird/app/HEAD/resources/timeline/timeline5.png"
+      ],
+      "sha256": "b31f3423f6fcb43527e74702f89cfb5f5b46bcc1572c4b73ad13687e4144a7c3",
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "aps-environment"
+          },
+          {
+            "name": "com.apple.developer.applesignin"
+          },
+          {
+            "name": "com.apple.developer.associated-appclip-app-identifiers"
+          },
+          {
+            "name": "com.apple.developer.associated-domains"
+          },
+          {
+            "name": "com.apple.developer.devicecheck.appattest-environment"
+          },
+          {
+            "name": "com.apple.developer.kernel.extended-virtual-addressing"
+          },
+          {
+            "name": "com.apple.developer.kernel.increased-memory-limit"
+          },
+          {
+            "name": "com.apple.developer.networking.carrier-constrained.app-optimized"
+          },
+          {
+            "name": "com.apple.developer.networking.carrier-constrained.appcategory"
+          },
+          {
+            "name": "com.apple.developer.pass-type-identifiers"
+          },
+          {
+            "name": "com.apple.developer.payment-pass-provisioning"
+          },
+          {
+            "name": "com.apple.developer.siri"
+          },
+          {
+            "name": "com.apple.developer.usernotifications.communication"
+          },
+          {
+            "name": "com.apple.developer.usernotifications.filtering"
+          },
+          {
+            "name": "com.apple.developer.usernotifications.time-sensitive"
+          },
+          {
+            "name": "com.apple.security.application-groups"
+          },
+          {
+            "name": "keychain-access-groups"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "NSAlarmKitUsageDescription",
+            "usageDescription": "Grok Bot can set alarms and timers when you ask it to."
+          },
+          {
+            "name": "NSCalendarsFullAccessUsageDescription",
+            "usageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to."
+          },
+          {
+            "name": "NSCalendarsUsageDescription",
+            "usageDescription": "Add events to your calendar from X."
+          },
+          {
+            "name": "NSCameraUsageDescription",
+            "usageDescription": "Capture and post photos and videos from X."
+          },
+          {
+            "name": "NSContactsUsageDescription",
+            "usageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X."
+          },
+          {
+            "name": "NSFaceIDUsageDescription",
+            "usageDescription": "Use FaceID to authenticate on X."
+          },
+          {
+            "name": "NSLocationUsageDescription",
+            "usageDescription": "Enjoy the X experience tailored to your location."
+          },
+          {
+            "name": "NSLocationWhenInUseUsageDescription",
+            "usageDescription": "Enjoy the X experience tailored to your location."
+          },
+          {
+            "name": "NSMicrophoneUsageDescription",
+            "usageDescription": "Capture and post videos with sound from X."
+          },
+          {
+            "name": "NSPhotoLibraryAddUsageDescription",
+            "usageDescription": "This lets you download photos and videos to your Photos."
+          },
+          {
+            "name": "NSPhotoLibraryUsageDescription",
+            "usageDescription": "Allow access to share photos from your camera roll."
+          },
+          {
+            "name": "NSRemindersFullAccessUsageDescription",
+            "usageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to."
+          },
+          {
+            "name": "NSSpeechRecognitionUsageDescription",
+            "usageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content."
+          },
+          {
+            "name": "NSUserTrackingUsageDescription",
+            "usageDescription": "This helps X show you more relevant ads."
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "12.46.1",
+          "buildVersion": "1",
+          "date": "2026-11-30T17:48:50Z",
+          "localizedDescription": "NeoFreeBird 7.4.0 (Twitter 12.46.1)\n\nNew Features\n- Added option to disable double-tap to like\n- Removed the “Calls” button\n- Added an option to stop rendering all media (helps with limited data)\n- Updated “Block Link Tracking” to skip t.co altogether\n- Added options to hide Tweets labeled as AI or Promoted\n- Added options to hide the “Videos” and “Articles” tabs in the History section\n- Added the option to enable a vertical tab bar for the iPhone\n- Enabled the experimental “Undo refresh” option for all users\n- Added a vertical tab bar option for iPhone Duo\n\nFixes\n- Fixed the message bar not showing up on iPad\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\n- Fixed some issues with forced LTR mode\n- Updated how blocking the typing indicator works\n- Fixed XChat attachments not loading\n- Fixed a few stale keys with the web reply option\n- Fixed some small bugs in timeline filtering\n- Fixed the tweak not bypassing all sensitive media warnings\n- Fixed the app hiding the old Twitter logo\n- Fixed the Dim theme not rendering some elements as white\n- Fixed a crash with custom fonts\n- Fixed longer tweets (only for X Premium users) not being able to be sent\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\n- Fixed major network stalls (should speed up the app considerably now)\n- Fixed the dim theme so that it no longer needs a restart to take effect\n- Fixed the app being extremely slow when run in LiveContainer\n- Fixed the web login option not working for users with the new web client and past 12.46",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
+          "size": 322963218,
+          "sha256": "b31f3423f6fcb43527e74702f89cfb5f5b46bcc1572c4b73ad13687e4144a7c3",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "buildVersion": "1"
+    },
+    {
+      "name": "Serenity",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "AltSourcerer",
+      "subtitle": "Ad-free TikTok",
+      "category": "social-networking",
+      "version": "47.5.0-7",
+      "versionDate": "2026-11-09",
+      "versionDescription": "TikTok 47.5.0-7 | Serenity\n\nAd-free build: sponsored feed ads are removed. TikTok Shop is hidden (Shop tab, cart, shop posts) and the unskippable wellbeing screens (Sleep Hours, daily screen-time lock) are suppressed — Family Pairing stays untouched. License-free — no activation code, no gate, nothing to unlock.\n\n> [!NOTE]\n> - Requires iOS 15.0+\n> - Ad-hoc signed — install via AltStore / Feather / SideStore / LiveContainer",
+      "downloadURL": "https://github.com/AltSourcerer/Altarpieces/releases/download/serenity-47.5.0-7/TikTok-Serenity-47.5.0-7.ipa",
+      "size": 493959757,
+      "localizedDescription": "TikTok without ads — sponsored feed ads removed, TikTok Shop hidden, unskippable wellbeing screens suppressed (Family Pairing untouched). License-free, nothing to unlock.",
+      "iconURL": "https://raw.githubusercontent.com/AltSourcerer/Altarpieces/main/assets/Serenity.png",
+      "tintColor": "000000",
+      "screenshotURLs": [],
+      "sha256": "750b800be5be711eaae8b8553a0336298dccbb4a898469e44e6345259df08a3f",
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "aps-environment"
+          },
+          {
+            "name": "com.apple.developer.applesignin"
+          },
+          {
+            "name": "com.apple.developer.associated-domains"
+          },
+          {
+            "name": "com.apple.developer.declared-age-range"
+          },
+          {
+            "name": "com.apple.developer.group-session"
+          },
+          {
+            "name": "com.apple.developer.in-app-payments"
+          },
+          {
+            "name": "com.apple.developer.kernel.extended-virtual-addressing"
+          },
+          {
+            "name": "com.apple.developer.kernel.increased-memory-limit"
+          },
+          {
+            "name": "com.apple.developer.networking.multicast"
+          },
+          {
+            "name": "com.apple.developer.networking.wifi-info"
+          },
+          {
+            "name": "com.apple.developer.pass-type-identifiers"
+          },
+          {
+            "name": "com.apple.developer.payment-pass-provisioning"
+          },
+          {
+            "name": "com.apple.developer.siri"
+          },
+          {
+            "name": "com.apple.developer.storekit.request-data"
+          },
+          {
+            "name": "com.apple.developer.usernotifications.communication"
+          },
+          {
+            "name": "com.apple.developer.usernotifications.time-sensitive"
+          },
+          {
+            "name": "com.apple.security.application-groups"
+          },
+          {
+            "name": "keychain-access-groups"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "NSAppleMusicUsageDescription",
+            "usageDescription": "To select sound from your library, allow us to access your Apple Music."
+          },
+          {
+            "name": "NSBluetoothAlwaysUsageDescription",
+            "usageDescription": "This will allow \"TikTok\" to find and connect to Bluetooth accessories. This app may also use Bluetooth to connect with nearby devices."
+          },
+          {
+            "name": "NSBluetoothPeripheralUsageDescription",
+            "usageDescription": "This will allow \"TikTok\" to find and connect to Bluetooth accessories. This app may also use Bluetooth to connect with nearby devices."
+          },
+          {
+            "name": "NSCalendarsUsageDescription",
+            "usageDescription": "Add events to your device calendar to get reminders when events start."
+          },
+          {
+            "name": "NSCameraUsageDescription",
+            "usageDescription": "You'll be able to record video."
+          },
+          {
+            "name": "NSContactsUsageDescription",
+            "usageDescription": "Sync your contacts to easily find people you know on TikTok. Your contacts will only be used to help you connect with friends."
+          },
+          {
+            "name": "NSFaceIDUsageDescription",
+            "usageDescription": "We'll use this to unlock features that require added security."
+          },
+          {
+            "name": "NSLocalNetworkUsageDescription",
+            "usageDescription": "The TikTok app will be able to discover and connect with devices that have the TikTok app installed for camera and screen sharing."
+          },
+          {
+            "name": "NSLocationWhenInUseUsageDescription",
+            "usageDescription": "If location services are enabled, TikTok will collect, store and use your device's approximate location to improve your experience."
+          },
+          {
+            "name": "NSMicrophoneUsageDescription",
+            "usageDescription": "To record audio, allow us to access your Microphone."
+          },
+          {
+            "name": "NSPhotoLibraryAddUsageDescription",
+            "usageDescription": "To upload from or download to your device, allow access to your photos in your phone settings."
+          },
+          {
+            "name": "NSPhotoLibraryUsageDescription",
+            "usageDescription": "To upload from or download to your device, allow access to your photos in your phone settings."
+          },
+          {
+            "name": "NSUserTrackingUsageDescription",
+            "usageDescription": "This allows TikTok to provide you with a better ads experience."
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "47.5.0-7",
+          "date": "2026-11-09",
+          "localizedDescription": "TikTok 47.5.0-7 | Serenity\n\nAd-free build: sponsored feed ads are removed. TikTok Shop is hidden (Shop tab, cart, shop posts) and the unskippable wellbeing screens (Sleep Hours, daily screen-time lock) are suppressed — Family Pairing stays untouched. License-free — no activation code, no gate, nothing to unlock.\n\n> [!NOTE]\n> - Requires iOS 15.0+\n> - Ad-hoc signed — install via AltStore / Feather / SideStore / LiveContainer",
+          "downloadURL": "https://github.com/AltSourcerer/Altarpieces/releases/download/serenity-47.5.0-7/TikTok-Serenity-47.5.0-7.ipa",
+          "size": 493959757,
+          "sha256": "750b800be5be711eaae8b8553a0336298dccbb4a898469e44e6345259df08a3f",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "YouMod",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Tonwalter888",
+      "subtitle": "YouMod",
+      "category": "photo-video",
+      "version": "21.49.5",
+      "versionDate": "2026-12-07T09:43:55Z",
+      "versionDescription": "21.49.5",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.49.5_2.0.0.ipa",
+      "size": 137510635,
+      "localizedDescription": "YouMod mod. Includes no ads, background playback, downloads, iSponsorBlock, PiP, and more.",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
+      "tintColor": "FF0000",
+      "screenshotURLs": [],
+      "sha256": "6110b68b517b6356bd6768515cd07687a9d8f8e18775df03c5ddc3748ef37efa",
+      "appPermissions": {
+        "entitlements": [
+          {
+            "name": "com.apple.security.application-groups"
+          },
+          {
+            "name": "com.apple.developer.associated-domains"
+          },
+          {
+            "name": "com.apple.developer.coremedia.allow-alternate-video-decoder-selection"
+          },
+          {
+            "name": "com.apple.developer.declared-age-range"
+          },
+          {
+            "name": "com.apple.developer.storekit.request-data"
+          },
+          {
+            "name": "com.apple.developer.device-information.user-assigned-device-name"
+          },
+          {
+            "name": "com.apple.developer.group-session"
+          },
+          {
+            "name": "keychain-access-groups"
+          },
+          {
+            "name": "com.apple.developer.networking.multicast"
+          },
+          {
+            "name": "aps-environment"
+          },
+          {
+            "name": "com.apple.developer.siri"
+          },
+          {
+            "name": "com.apple.developer.networking.wifi-info"
+          }
+        ],
+        "privacy": [
+          {
+            "name": "NSCameraUsageDescription",
+            "usageDescription": "Used to record and upload videos to YouTube."
+          },
+          {
+            "name": "NSMicrophoneUsageDescription",
+            "usageDescription": "Used to record audio for videos."
+          },
+          {
+            "name": "NSPhotoLibraryUsageDescription",
+            "usageDescription": "Used to upload photos and videos from your library."
+          },
+          {
+            "name": "NSPhotoLibraryAddUsageDescription",
+            "usageDescription": "Used to save videos to your photo library."
+          },
+          {
+            "name": "NSAppleMusicUsageDescription",
+            "usageDescription": "Allows access to Apple Music for background playback and media features."
+          },
+          {
+            "name": "NSBluetoothPeripheralUsageDescription",
+            "usageDescription": "Used for connecting to Bluetooth devices."
+          },
+          {
+            "name": "NSLocalNetworkUsageDescription",
+            "usageDescription": "Used to discover and connect to devices on your local network."
+          }
+        ]
+      },
+      "versions": [
+        {
+          "version": "21.49.5",
+          "date": "2026-12-07T09:43:55Z",
+          "localizedDescription": "21.49.5",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.49.5_2.0.0.ipa",
+          "size": 137510635,
+          "sha256": "6110b68b517b6356bd6768515cd07687a9d8f8e18775df03c5ddc3748ef37efa",
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
