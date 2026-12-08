@@ -14,16 +14,16 @@
       "developerName": "Tonwalter888",
       "subtitle": "YouMod",
       "category": "photo-video",
-      "version": "21.47.6",
-      "versionDate": "2026-11-23T00:23:16Z",
-      "versionDescription": "21.47.6",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.47.6_2.0.0.ipa",
-      "size": 136027998,
+      "version": "21.49.5",
+      "versionDate": "2026-12-07T09:43:55Z",
+      "versionDescription": "21.49.5",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.49.5_2.0.0.ipa",
+      "size": 137510635,
       "localizedDescription": "YouMod mod. Includes no ads, background playback, downloads, iSponsorBlock, PiP, and more.",
       "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
       "tintColor": "FF0000",
       "screenshotURLs": [],
-      "sha256": "45fd54dca3e4e2dcdcde771f2d11bca28e0f13f8500f8db758c2c974dd37ea06",
+      "sha256": "6110b68b517b6356bd6768515cd07687a9d8f8e18775df03c5ddc3748ef37efa",
       "appPermissions": {
         "entitlements": [
           {
@@ -96,12 +96,12 @@
       },
       "versions": [
         {
-          "version": "21.47.6",
-          "date": "2026-11-23T00:23:16Z",
-          "localizedDescription": "21.47.6",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.47.6_2.0.0.ipa",
-          "size": 136027998,
-          "sha256": "45fd54dca3e4e2dcdcde771f2d11bca28e0f13f8500f8db758c2c974dd37ea06",
+          "version": "21.49.5",
+          "date": "2026-12-07T09:43:55Z",
+          "localizedDescription": "21.49.5",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.49.5_2.0.0.ipa",
+          "size": 137510635,
+          "sha256": "6110b68b517b6356bd6768515cd07687a9d8f8e18775df03c5ddc3748ef37efa",
           "minOSVersion": "17.0"
         }
       ]
