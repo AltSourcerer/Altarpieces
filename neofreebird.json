@@ -12,13 +12,13 @@
       "name": "NeoFreeBird",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
-      "subtitle": "NeoFreeBird 7.4.1",
+      "subtitle": "NeoFreeBird 7.4.2",
       "category": "social",
       "version": "12.51",
-      "versionDate": "2026-12-10T04:09:31Z",
-      "versionDescription": "NeoFreeBird 7.4.1 (Twitter 12.51)\n\nNew Features\n- Updated X to 12.51\n- Added a manual login button (click this once you’ve finished logging in through the web view but are stuck at the home timeline)\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\n- Adds custom refresh sounds (same restrictions as custom send sounds)\n- Enabled the Undo and Redo Refresh buttons\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\n- Updated the media downloader to use the refreshed menus\n\nFixes\n- Fixed poll bars being missing on the Dim theme\n- Fixed the “Lock Twitter” option permanently locking users out of the app\n- Fixed the web reply option not working\n- Fixed the video timestamp option not working\n- Fixed the spaces bar leaving a blank spot when the option to hide it was on\n- Fixed sideloading through SideStore/AltStore\n- Fixed sensitive profiles and tweets being hidden\n- Fixed the default reply sorting always loading replies by relevancy\n- Fixed forced LTR breaking Arabic text\n- Fixed Liquid Glass breaking some accent colors in versions 12.50+\n- Fixed the reply sort order being broken when sorting by most liked\n- Fixed the custom tab bar not being locked in correctly\n- Fixed Fast Blocking not working",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
-      "size": 295331780,
+      "versionDate": "2026-12-10T22:04:15Z",
+      "versionDescription": "NeoFreeBird 7.4.2 (Twitter 12.51)\n\nFixes\n- Fixed tweets and replies being unable to be sent\n- Fixed extremely slow loading times",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
+      "size": 295337284,
       "localizedDescription": "Twitter, as it was before the rebrand: the bird icon and Twitter naming are back. Built on BHTwitter — download videos, hide ads and promoted tweets, block link tracking, custom fonts and tints, the classic tab bar, and much more. Open the NeoFreeBird settings by holding the Twitter icon at the top of the home feed.",
       "iconURL": "https://raw.githubusercontent.com/AltSourcerer/Altarpieces/main/assets/NeoFreeBird.png",
       "tintColor": "1DA1F2",
@@ -29,7 +29,7 @@
         "https://raw.githubusercontent.com/NeoFreeBird/app/HEAD/resources/timeline/timeline4.png",
         "https://raw.githubusercontent.com/NeoFreeBird/app/HEAD/resources/timeline/timeline5.png"
       ],
-      "sha256": "62e11e45f36f99d37315cfe9a15e8f9d239997d87ed5935e36d606e41932a612",
+      "sha256": "ca2b8c258b1bc67c6ffdf6c94a3969f6b35213766e94ea020d381db31234b34e",
       "appPermissions": {
         "entitlements": [
           {
@@ -147,11 +147,11 @@
         {
           "version": "12.51",
           "buildVersion": "29",
-          "date": "2026-12-10T04:09:31Z",
-          "localizedDescription": "NeoFreeBird 7.4.1 (Twitter 12.51)\n\nNew Features\n- Updated X to 12.51\n- Added a manual login button (click this once you’ve finished logging in through the web view but are stuck at the home timeline)\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\n- Adds custom refresh sounds (same restrictions as custom send sounds)\n- Enabled the Undo and Redo Refresh buttons\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\n- Updated the media downloader to use the refreshed menus\n\nFixes\n- Fixed poll bars being missing on the Dim theme\n- Fixed the “Lock Twitter” option permanently locking users out of the app\n- Fixed the web reply option not working\n- Fixed the video timestamp option not working\n- Fixed the spaces bar leaving a blank spot when the option to hide it was on\n- Fixed sideloading through SideStore/AltStore\n- Fixed sensitive profiles and tweets being hidden\n- Fixed the default reply sorting always loading replies by relevancy\n- Fixed forced LTR breaking Arabic text\n- Fixed Liquid Glass breaking some accent colors in versions 12.50+\n- Fixed the reply sort order being broken when sorting by most liked\n- Fixed the custom tab bar not being locked in correctly\n- Fixed Fast Blocking not working",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-Twitter_7.4.1_12.51.ipa",
-          "size": 295331780,
-          "sha256": "62e11e45f36f99d37315cfe9a15e8f9d239997d87ed5935e36d606e41932a612",
+          "date": "2026-12-10T22:04:15Z",
+          "localizedDescription": "NeoFreeBird 7.4.2 (Twitter 12.51)\n\nFixes\n- Fixed tweets and replies being unable to be sent\n- Fixed extremely slow loading times",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
+          "size": 295337284,
+          "sha256": "ca2b8c258b1bc67c6ffdf6c94a3969f6b35213766e94ea020d381db31234b34e",
           "minOSVersion": "15.4"
         }
       ],
