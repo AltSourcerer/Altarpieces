@@ -14,16 +14,16 @@
       "developerName": "AltSourcerer",
       "subtitle": "Ad-free TikTok",
       "category": "social-networking",
-      "version": "47.5.0-8",
+      "version": "47.5.0-9",
       "versionDate": "2026-12-12",
-      "versionDescription": "TikTok 47.5.0-8 | Serenity\n\nAd-free build: sponsored feed ads are removed. TikTok Shop is hidden (Shop tab, cart, shop posts, product cards), paid-partnership / promotional posts are removed and the unskippable wellbeing screens (Sleep Hours, daily screen-time lock) are suppressed — Family Pairing stays untouched. License-free — no activation code, no gate, nothing to unlock.\n\n> [!NOTE]\n> - Requires iOS 15.0+\n> - Ad-hoc signed — install via AltStore / Feather / SideStore / LiveContainer",
-      "downloadURL": "https://github.com/AltSourcerer/Altarpieces/releases/download/serenity-47.5.0-8/TikTok-Serenity-47.5.0-8.ipa",
-      "size": 493962013,
+      "versionDescription": "TikTok 47.5.0-9 | Serenity\n\nAd-free build: sponsored feed ads are removed. TikTok Shop is hidden (Shop tab, cart, shop posts, product cards), paid-partnership / promotional posts are removed and the unskippable wellbeing screens (Sleep Hours, daily screen-time lock) are suppressed — Family Pairing stays untouched. License-free — no activation code, no gate, nothing to unlock.\n\n> [!NOTE]\n> - Requires iOS 15.0+\n> - Ad-hoc signed — install via AltStore / Feather / SideStore / LiveContainer",
+      "downloadURL": "https://github.com/AltSourcerer/Altarpieces/releases/download/serenity-47.5.0-9/TikTok-Serenity-47.5.0-9.ipa",
+      "size": 493962211,
       "localizedDescription": "TikTok without ads — sponsored feed ads and paid-partnership posts removed, TikTok Shop and product cards hidden, unskippable wellbeing screens suppressed (Family Pairing untouched). License-free, nothing to unlock.",
       "iconURL": "https://raw.githubusercontent.com/AltSourcerer/Altarpieces/main/assets/Serenity.png",
       "tintColor": "000000",
       "screenshotURLs": [],
-      "sha256": "486131f7370a6bc4af84f6fcda651607d0c30d582fc195c3150b770c2f9ba0b0",
+      "sha256": "27f203f3822dabfaf28ccf09d59f5771d9b1c5461d2cf52a4f834efbc93d1a6a",
       "appPermissions": {
         "entitlements": [
           {
@@ -138,12 +138,12 @@
       },
       "versions": [
         {
-          "version": "47.5.0-8",
+          "version": "47.5.0-9",
           "date": "2026-12-12",
-          "localizedDescription": "TikTok 47.5.0-8 | Serenity\n\nAd-free build: sponsored feed ads are removed. TikTok Shop is hidden (Shop tab, cart, shop posts, product cards), paid-partnership / promotional posts are removed and the unskippable wellbeing screens (Sleep Hours, daily screen-time lock) are suppressed — Family Pairing stays untouched. License-free — no activation code, no gate, nothing to unlock.\n\n> [!NOTE]\n> - Requires iOS 15.0+\n> - Ad-hoc signed — install via AltStore / Feather / SideStore / LiveContainer",
-          "downloadURL": "https://github.com/AltSourcerer/Altarpieces/releases/download/serenity-47.5.0-8/TikTok-Serenity-47.5.0-8.ipa",
-          "size": 493962013,
-          "sha256": "486131f7370a6bc4af84f6fcda651607d0c30d582fc195c3150b770c2f9ba0b0",
+          "localizedDescription": "TikTok 47.5.0-9 | Serenity\n\nAd-free build: sponsored feed ads are removed. TikTok Shop is hidden (Shop tab, cart, shop posts, product cards), paid-partnership / promotional posts are removed and the unskippable wellbeing screens (Sleep Hours, daily screen-time lock) are suppressed — Family Pairing stays untouched. License-free — no activation code, no gate, nothing to unlock.\n\n> [!NOTE]\n> - Requires iOS 15.0+\n> - Ad-hoc signed — install via AltStore / Feather / SideStore / LiveContainer",
+          "downloadURL": "https://github.com/AltSourcerer/Altarpieces/releases/download/serenity-47.5.0-9/TikTok-Serenity-47.5.0-9.ipa",
+          "size": 493962211,
+          "sha256": "27f203f3822dabfaf28ccf09d59f5771d9b1c5461d2cf52a4f834efbc93d1a6a",
           "minOSVersion": "15.0"
         }
       ]
